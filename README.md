@@ -1,5 +1,16 @@
 # handballnet-kalender · Mannschafts-Spielpläne als Kalender-Abo
 
+> **Stillgelegt am 8.12.2026.** Die Feeds dieses Repos stehen seit dem 26.10.2026.
+> handball.net beantwortet die genutzte Schnittstelle seither für Skripte mit
+> „403 Forbidden“ (Cloudflare) – das ist eine Entscheidung des Betreibers und wird
+> nicht umgangen. Nötig ist das Tool auch nicht mehr: handball.net bietet wieder ein
+> eigenes Abo je Mannschaft an. Auf der Mannschaftsseite den Kalender-Knopf
+> „Spielplan des Teams im eigenen Kalender abonnieren“ wählen, oder direkt
+> `https://www.handball.net/kalender/team/<team_id>.ics` abonnieren
+> (z. B. `86629` für HVE 1. Herren, `97297` für HVE 2. Herren, `87292` für
+> PSV Recklinghausen Damen). Der Zeitplan des Workflows ist entfernt; veröffentlicht
+> wird nur noch dieser Hinweis. Der Rest des READMEs beschreibt den Stand davor.
+
 Baut aus den Spielplänen von **handball.net** Kalender-Abos (ICS) für **frei wählbare
 Mannschaften** – je Mannschaft einen Feed, dazu beliebige Zusammenstellungen. Mit Halle
 und Adresse im Termin, Gegner und Staffel im Titel, Ergebnis nach dem Spiel. Ein

@@ -22,102 +22,105 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:A · HSG Gevelsberg Silschede – HVE 1. Herren
+SUMMARY:A · HSG Gevelsberg Silschede – HVE 1. Herren · 40:39
 DTSTART;TZID=Europe/Berlin:20260912T193000
 DTEND;TZID=Europe/Berlin:20260912T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368939@handball.net
-DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 2\n
- Schiedsrichter: Serkan Kahraman\, Markus Schürhoff\nhttps://www.handball.
- net/match/368939
-LAST-MODIFIED:20260911T095526Z
+DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 2 
+ · Ergebnis 40:39\nSchiedsrichter: Serkan Kahraman\, Markus Schürhoff\nht
+ tps://www.handball.net/match/368939
+LAST-MODIFIED:20261026T035408Z
 LOCATION:SPH Gevelsberg-West\, Am Hofe 10\, 58285 Gevelsberg
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368939
-X-HANDBALLNET-STATUS:Angesetzt
+X-HANDBALLNET-STATUS:Beendet
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:H · HVE 1. Herren – Ahlener SG 93 e.V. II
+SUMMARY:H · HVE 1. Herren – Ahlener SG 93 e.V. II · 24:26
 DTSTART;TZID=Europe/Berlin:20260919T193000
 DTEND;TZID=Europe/Berlin:20260919T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368947@handball.net
-DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 3\nSchie
- dsrichter: Thorsten Mild\, Dominic Zientek\nhttps://www.handball.net/match
- /368947
-LAST-MODIFIED:20260911T095526Z
+DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 3 · Erg
+ ebnis 24:26\nSchiedsrichter: Thorsten Mild\, Dominic Zientek\nhttps://www.
+ handball.net/match/368947
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368947
-X-HANDBALLNET-STATUS:Angesetzt
+X-HANDBALLNET-STATUS:Beendet
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:A · ASC 09 Dortmund – HVE 1. Herren
+SUMMARY:A · ASC 09 Dortmund – HVE 1. Herren · 26:27
 DTSTART;TZID=Europe/Berlin:20260926T190000
 DTEND;TZID=Europe/Berlin:20260926T210000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368954@handball.net
-DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 4\n
- Schiedsrichter: Jonathan Berse\, Tim Simon\nhttps://www.handball.net/match
- /368954
-LAST-MODIFIED:20260911T095526Z
+DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 4 
+ · Ergebnis 26:27\nSchiedsrichter: Jonathan Berse\, Tim Simon\nhttps://www
+ .handball.net/match/368954
+LAST-MODIFIED:20261026T035408Z
 LOCATION:SPH. Aplerbeck I\, Schweizer Allee 25\, 44287 Dortmund
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368954
-X-HANDBALLNET-STATUS:Angesetzt
+X-HANDBALLNET-STATUS:Beendet
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:A · TV Westfalia Halingen e.V. – HVE 1. Herren
+SUMMARY:A · TV Westfalia Halingen e.V. – HVE 1. Herren · 1:0
 DTSTART;TZID=Europe/Berlin:20261003T191500
 DTEND;TZID=Europe/Berlin:20261003T211500
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368958@handball.net
-DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 5\n
- Schiedsrichter: Philipp Bankwitz\nhttps://www.handball.net/match/368958
-LAST-MODIFIED:20260911T095526Z
+DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 5 
+ · Ergebnis 1:0\nSchiedsrichter: Fabian Schwenk\, Andreas Wunder\nhttps://
+ www.handball.net/match/368958
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Mehrzweckhalle Menden-Halingen\, Halinger Dorfstraße\, 58708 Men
  den-Halingen
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368958
-X-HANDBALLNET-STATUS:Angesetzt
+X-HANDBALLNET-STATUS:Finalizado por sancion
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:H · HVE 1. Herren – Handball SV Westerholt e.V.
+SUMMARY:H · HVE 1. Herren – Handball SV Westerholt e.V. · 29:22
 DTSTART;TZID=Europe/Berlin:20261010T193000
 DTEND;TZID=Europe/Berlin:20261010T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368968@handball.net
-DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 6\nSchie
- dsrichter: Oliver Lüchtefeld\nhttps://www.handball.net/match/368968
-LAST-MODIFIED:20260911T095526Z
+DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 6 · Erg
+ ebnis 29:22\nSchiedsrichter: Oliver Lüchtefeld\, Arnulf Lohr\nhttps://www
+ .handball.net/match/368968
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368968
-X-HANDBALLNET-STATUS:Angesetzt
+X-HANDBALLNET-STATUS:Beendet
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – HCE Bergkamen 1.H
 DTSTART;TZID=Europe/Berlin:20261030T193000
 DTEND;TZID=Europe/Berlin:20261030T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368932@handball.net
-DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 1\nhttps
- ://www.handball.net/match/368932
-LAST-MODIFIED:20260911T095526Z
+DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 1\nSchie
+ dsrichter: Serkan Kahraman\, Markus Schürhoff\nhttps://www.handball.net/m
+ atch/368932
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368932
 X-HANDBALLNET-STATUS:Angesetzt
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:H · HVE 1. Herren – TuS Westfalia Hombruch 1891 e.V.
+SUMMARY:H · HVE 1. Herren – TuS Westfalia Hombruch
 DTSTART;TZID=Europe/Berlin:20261107T193000
 DTEND;TZID=Europe/Berlin:20261107T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368981@handball.net
-DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 8\nhttps
- ://www.handball.net/match/368981
-LAST-MODIFIED:20260911T095526Z
+DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 8\nSchie
+ dsrichter: * *\, * *\nhttps://www.handball.net/match/368981
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368981
@@ -127,11 +130,12 @@ BEGIN:VEVENT
 SUMMARY:A · PSV e.V. Recklinghausen – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20261115T170000
 DTEND;TZID=Europe/Berlin:20261115T190000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368983@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 9\n
- https://www.handball.net/match/368983
-LAST-MODIFIED:20260911T095526Z
+ Schiedsrichter: Ronald Zent\, Ralf Mencke\nhttps://www.handball.net/match/
+ 368983
+LAST-MODIFIED:20261026T035408Z
 LOCATION:SPH. Reckl.-Nord\, Halterner Straße 125\, 45657 Recklinghausen
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368983
@@ -141,11 +145,12 @@ BEGIN:VEVENT
 SUMMARY:A · TuS Ferndorf 2 – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20261120T193000
 DTEND;TZID=Europe/Berlin:20261120T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368975@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 7\n
- https://www.handball.net/match/368975
-LAST-MODIFIED:20260911T095526Z
+ Schiedsrichter: Thorsten Mild\, Dominic Zientek\nhttps://www.handball.net/
+ match/368975
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Kreuztal\, Am Park\, 57223 Kreuztal
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368975
@@ -155,11 +160,12 @@ BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – HSG Hattingen-Sprockhövel 1
 DTSTART;TZID=Europe/Berlin:20261128T193000
 DTEND;TZID=Europe/Berlin:20261128T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368991@handball.net
-DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 10\nhttp
- s://www.handball.net/match/368991
-LAST-MODIFIED:20260911T095526Z
+DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 10\nSchi
+ edsrichter: Frank Panofen\, Andreas Schaeper\nhttps://www.handball.net/mat
+ ch/368991
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368991
@@ -169,11 +175,11 @@ BEGIN:VEVENT
 SUMMARY:A · HSC Haltern-Sythen – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20261205T173000
 DTEND;TZID=Europe/Berlin:20261205T193000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-368999@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 11
  \nhttps://www.handball.net/match/368999
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:SPH. Schulzentrum Haltern\, Philippistraße 30\, 45721 Haltern
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/368999
@@ -183,11 +189,11 @@ BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – HSG Herdecke/Ende
 DTSTART;TZID=Europe/Berlin:20261212T193000
 DTEND;TZID=Europe/Berlin:20261212T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369007@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 12\nhttp
  s://www.handball.net/match/369007
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369007
@@ -197,11 +203,11 @@ BEGIN:VEVENT
 SUMMARY:A · OSC Dortmund 1931 e.V. – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369015@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 13
  \nhttps://www.handball.net/match/369015
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:SPH. Hacheney\, Hacheneyer Straße 182\, 44265 Dortmund
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369015
@@ -211,11 +217,11 @@ BEGIN:VEVENT
 SUMMARY:A · HCE Bergkamen 1.H – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20270124T170000
 DTEND;TZID=Europe/Berlin:20270124T190000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369023@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 14
  \nhttps://www.handball.net/match/369023
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Overberge\, Hansastraße\, 59192 Bergkamen-Overberge
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369023
@@ -225,11 +231,11 @@ BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – HSG Gevelsberg Silschede
 DTSTART;TZID=Europe/Berlin:20270130T193000
 DTEND;TZID=Europe/Berlin:20270130T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369030@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 15\nhttp
  s://www.handball.net/match/369030
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369030
@@ -239,11 +245,11 @@ BEGIN:VEVENT
 SUMMARY:A · Ahlener SG 93 e.V. II – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20270207T170000
 DTEND;TZID=Europe/Berlin:20270207T190000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369038@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 16
  \nhttps://www.handball.net/match/369038
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Friedrich-Ebert-Halle II\, Dolbergerstraße/Henry-Dunant-Weg\, 59
  229 Ahlen
 STATUS:CONFIRMED
@@ -254,11 +260,11 @@ BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – ASC 09 Dortmund
 DTSTART;TZID=Europe/Berlin:20270220T193000
 DTEND;TZID=Europe/Berlin:20270220T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369045@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 17\nhttp
  s://www.handball.net/match/369045
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369045
@@ -268,11 +274,11 @@ BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – TV Westfalia Halingen e.V.
 DTSTART;TZID=Europe/Berlin:20270227T193000
 DTEND;TZID=Europe/Berlin:20270227T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369049@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 18\nhttp
  s://www.handball.net/match/369049
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369049
@@ -282,11 +288,11 @@ BEGIN:VEVENT
 SUMMARY:A · Handball SV Westerholt e.V. – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20270306T190000
 DTEND;TZID=Europe/Berlin:20270306T210000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369059@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 19
  \nhttps://www.handball.net/match/369059
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:SPH. Am Bahnhof\, Kuhstraße 55\, 45701 Herten-Westerholt
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369059
@@ -296,25 +302,25 @@ BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – TuS Ferndorf 2
 DTSTART;TZID=Europe/Berlin:20270313T193000
 DTEND;TZID=Europe/Berlin:20270313T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369066@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 20\nhttp
  s://www.handball.net/match/369066
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369066
 X-HANDBALLNET-STATUS:Angesetzt
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:A · TuS Westfalia Hombruch 1891 e.V. – HVE 1. Herren
+SUMMARY:A · TuS Westfalia Hombruch – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20270320T160000
 DTEND;TZID=Europe/Berlin:20270320T180000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369072@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 21
  \nhttps://www.handball.net/match/369072
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:SPH. Renninghausen\, Am Hombruchsfeld 55A\, 44225 Dortmund
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369072
@@ -324,11 +330,11 @@ BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – PSV e.V. Recklinghausen
 DTSTART;TZID=Europe/Berlin:20270410T193000
 DTEND;TZID=Europe/Berlin:20270410T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369074@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 22\nhttp
  s://www.handball.net/match/369074
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369074
@@ -338,11 +344,11 @@ BEGIN:VEVENT
 SUMMARY:A · HSG Hattingen-Sprockhövel 1 – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20270418T170000
 DTEND;TZID=Europe/Berlin:20270418T190000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369082@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 23
  \nhttps://www.handball.net/match/369082
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Kreissporthalle Hattingen\, Goethestraße\, 45525 Hattingen
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369082
@@ -350,13 +356,13 @@ X-HANDBALLNET-STATUS:Angesetzt
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – HSC Haltern-Sythen
-DTSTART;TZID=Europe/Berlin:20270423T193000
-DTEND;TZID=Europe/Berlin:20270423T213000
-DTSTAMP:20260911T095526Z
+DTSTART;TZID=Europe/Berlin:20270423T201500
+DTEND;TZID=Europe/Berlin:20270423T221500
+DTSTAMP:20261026T035408Z
 UID:match-369090@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 24\nhttp
  s://www.handball.net/match/369090
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369090
@@ -366,11 +372,11 @@ BEGIN:VEVENT
 SUMMARY:A · HSG Herdecke/Ende – HVE 1. Herren
 DTSTART;TZID=Europe/Berlin:20270501T170000
 DTEND;TZID=Europe/Berlin:20270501T190000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369098@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nAuswärtsspiel · Spieltag 25
  \nhttps://www.handball.net/match/369098
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:SPH Herdecke-Bleichstein\, Bleichstein\, 58313 Herdecke
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369098
@@ -380,11 +386,11 @@ BEGIN:VEVENT
 SUMMARY:H · HVE 1. Herren – OSC Dortmund 1931 e.V.
 DTSTART;TZID=Europe/Berlin:20270507T193000
 DTEND;TZID=Europe/Berlin:20270507T213000
-DTSTAMP:20260911T095526Z
+DTSTAMP:20261026T035408Z
 UID:match-369106@handball.net
 DESCRIPTION:HVW Männer Oberliga Staffel 2\nHeimspiel · Spieltag 26\nhttp
  s://www.handball.net/match/369106
-LAST-MODIFIED:20260911T095526Z
+LAST-MODIFIED:20261026T035408Z
 LOCATION:Sporthalle Gänsewinkel\, Grünstraße. 70\, 58239 Schwerte
 STATUS:CONFIRMED
 URL:https://www.handball.net/match/369106
